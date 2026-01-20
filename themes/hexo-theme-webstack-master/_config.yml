@@ -1,0 +1,558 @@
+
+# 网站图标
+favicon: https://logmanual.gitee.io/mayday-navigation/image/adp5r-ajqx6-001.ico
+banner: /images/webstack_banner_cn.png
+
+# 网站 logo
+
+logo:
+  expanded: https://logmanual.gitee.io/mayday-navigation/image/logo2.png
+  collapsed: /images/logo-collapsed@2x.png
+  dark: /images/logo_dark@2x.png
+
+flag:
+  icon: flag-cn
+  name: Chinese
+
+search: true
+
+githubCorner: '<a href="https://github.com/AmbitionPro" class="github-corner" aria-label="View source on GitHub"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>'
+
+menu:
+  - name: 博客
+    # icon: fa fa-id-card
+    config: Blog
+
+  - name: 常用工具
+    # icon: fa fa-tools
+    config: Tools
+
+  - name: UI 库
+    # icon: fa fa-circle-o
+    config: Ui
+
+  - name: 文档/手册
+    # icon: fa fa-trademark
+    config: Docs
+    submenu:
+      - name: 框架文档
+        config: Web
+      - name: 前端基础
+        config: WebDocs
+
+  - name: 知识
+    # icon: fa fa-book
+    config: Knowledge
+    # submenu: 
+    #   - name: 知识平台 
+    #     config: Knowledge
+    #   - name: 知识内容
+    #     config: News
+  - name: 娱乐
+    # icon: fa fa-bars
+    config: Play
+    submenu:
+      - name: 创意网站
+        config: Interesting
+      - name: 在线游戏
+        config: Game
+  - name: 社区
+    # icon: far fa-star
+    config: Community
+
+  - name: 平台
+    # icon: fa fa-american-sign-language-interpreting
+    config: Ambitions
+
+  - name: 规范
+    # icon: fa fa-bars
+    config: Specification
+  - name: 设计
+    config: 
+    submenu:
+      - name: 设计师
+        config: Design
+      - name: 素材/图标
+        config: Material
+      - name: 配色
+        config: Blendent
+
+
+
+# ---------------------------------
+
+# 待分类 - 模板
+
+# ---------------------------------
+  
+  # - name: 系统镜像
+  #   icon: fab fa-codepen
+  #   config: 
+  # - name: 工具
+  #   icon: fas fa-tools
+  #   submenu:
+  #     - name: 开发工具
+  #       icon: fas fa-tools
+  #       config: devTools
+  #     - name: 我的博客
+  #       icon: fas fa-blog
+  #       config: myBlog
+
+# 博客
+Blog:
+
+  # - name: 知识库 - 时页博客
+  #   url: http://www.logmanual.top
+  #   img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/QS@AmRncKSHF.png
+  #   description: 
+  # - name: 时页博客
+  #   url: http://www.smartbook.top
+  #   img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/QS@AmRncKSHF.png
+  #   description: 我一直沉浸在解决自己的问题当中
+  - name: CodeGrid
+    url: http://www.codegrid.cn
+    # img: /images/logos/myblog.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/logo2.png
+    description: 
+  - name: 阮一峰的网络日志
+    url: http://www.ruanyifeng.com/blog/javascript/
+    # img: /images/logos/ryf.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/ryf.png
+    description: JavaScript - 阮一峰的网络日志
+  - name: 廖雪峰
+    url: https://www.liaoxuefeng.com/ 
+    # img: /images/logos/ryf.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/lxf.png
+    description: 廖雪峰的官方网站
+  - name: 向往的那片海洋 - CSDN
+    url: https://blog.csdn.net/weixin_46229298
+    # img: /images/logos/myblog.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/myblog.png
+    description: 
+
+# 工具
+Tools:
+  - name: Github
+    url: https://github.com/
+    # img: ./images/logos/github.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/github.png
+    description: 面向开源及私有软件项目的托管平台。（国外）
+  - name: 码云
+    url: https://gitee.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/码云.png
+    description: 面向开源及私有软件项目的托管平台。（国内）
+
+  - name: 腾讯文档
+    url: https://docs.qq.com/desktop/
+    # img: ./images/logos/txwd.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/txwd.png
+    description: 经常会用到的在线文档
+  - name: DevHints
+    url: https://devhints.io/
+    # img: ./images/logos/DevHints.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/DevHints.png
+    description: 技术速查表
+  - name: 有道翻译
+    url: https://fanyi.youdao.com/
+    # img: ./images/logos/有道
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/有道.png
+    description: 免费、即时的多语种在线翻译
+  - name: BootCDN
+    url: https://www.bootcdn.cn/
+    # img: ./images/logos/BootCDN.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/BootCDN.png
+    description: 前端开源项目免费 CDN 服务
+  # - name: Easy Mock
+  #   url: https://mock.mengxuegu.com/
+  #   img: https://camo.githubusercontent.com/10f6c554104a040d4a19547b8af3583293b625d1304ffefdf2e2af4d317e701d/687474703a2f2f696d672e736f756368652e636f6d2f32303137303530392f706e672f66666639643835303631393963346266386363353362616439643834393231352e706e67
+  #   description: 可视化，并且能快速生成模拟数据的服务。
+  - name: 语雀
+    url: https://www.yuque.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/yuque.png
+    description: 优雅高效的在线文档编辑与协同工具
+  # - name: 飞冰
+  #   url: https://alibaba.github.io/ice
+  #   img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/wYZRF8cU4apO.png
+  #   description: 简单而友好的前端研发体系
+  - name: Mac代码块
+    url: https://carbon.now.sh/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/mac.jpg
+    description: 快速生成 MAC 样式的代码块
+  - name: 文叔叔快传
+    url: https://www.wenshushu.cn/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/文叔叔快传.png
+    description: 一款可以将任意文件，简单、安全、极速传给你朋友的工具
+  - name: ITELLYOU
+    url: https://next.itellyou.cn/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/ITELLYOU.png
+    description: 提供可靠的原版软件 - 原版镜像系统网站
+
+
+
+# UI 类
+Ui:
+  - name: Element-UI
+    url: https://element.eleme.cn/#/zh-CN/component/installation
+    # img: ./images/logos/elementui.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/elementui.png
+    description: 基于 Vue 2.0 的桌面端组件库
+  - name: Vant
+    url: https://vant-contrib.gitee.io/vant/#/zh-CN/home
+    # img: ./images/logos/vant
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/vant.png
+    description: 有赞前端团队开源的移动端组件库
+  - name: MATERIAL-UI
+    url: https://material-ui.com/zh/
+    # img: ./images/logos/MATERIAL-UI.svg
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/MATERIAL-UI.png
+    description: React 组件用于更快速、更简便的 web 开发
+  - name: Ant Design
+    url: https://ant.design/index-cn
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/antdesign.png
+    description: 基于 Ant Design 设计体系的 React UI 组件库
+
+# 文档
+# Docs:
+Web:
+  - name: 印记中文
+    url: https://docschina.org/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/kong.png
+    description: 
+  - name: Vue
+    url: https://cn.vuejs.org/
+    # img: ./images/logos/vue.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/vue.png
+    description: 渐进式 JavaScript 框架    
+  - name: React
+    url: https://reactjs.bootcss.com/docs/getting-started.html
+    # img: ./images/logos/react.jfif
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/react.png
+    description: 用于构建用户界面的 JavaScript 库  
+  - name: Axios
+    url: http://www.axios-js.com/zh-cn/docs/
+    # img: ./images/logos/axios.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/axios.png
+    description: 易用、简洁且高效的 http 库  
+  - name: Tailwind
+    url: https://www.tailwindcss.cn/docs
+    # img: ./images/logos/Tailwind.svg
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/Tailwind.svg
+    description: 一个功能类优先的 CSS 框架
+  - name: Bootstrap
+    url: https://v3.bootcss.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/Bootstrap.png
+    description: 用于开发响应式布局、移动设备优先的 WEB 项目。
+  - name: 微信官方文档
+    url: https://developers.weixin.qq.com/doc/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/kong.png
+    description: 腾讯开放文档
+  - name: Node
+    url: https://nodejs.org/zh-cn/docs/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/Node.png
+    description: 设计用来构建可扩展的网络应用
+  - name: Webpack
+    url: https://www.webpackjs.com/concepts/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/webpack.png
+    description: 一个现代 JavaScript 应用程序的静态模块打包器
+  - name: Mongoose
+    url: http://mongoosejs.net/docs/guide.html
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/Mongoose.png
+    description: 编写MongoDB验证，转换和业务逻辑是非常麻烦的. 所以我们发明了Mongoose
+  - name: npm 中文文档
+    url: https://www.npmjs.cn/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/npm.png
+    description: 世界上最大的软件注册表
+  - name: GraphQL 中文文档
+    url: https://graphql.cn/learn/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/GraphQL.png
+    description: 查询语言
+
+  - name: Sass
+    url: https://www.sass.hk/docs/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/sass.png
+    description: 一款强化 CSS 的辅助工具
+  - name: Less
+    url: https://less.bootcss.com/#%E6%A6%82%E8%A7%88
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/less.png
+    description: 一门向后兼容的 CSS 扩展语言
+
+WebDocs:
+  - name: HTML 标签参考手册
+    url: https://www.w3school.com.cn/tags/index.asp
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/html.png
+    description: 
+  - name: CSS 参考手册
+    url: http://css.doyoe.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/css.png
+    description: CSS3 参考手册，中文版在线资料
+
+
+# 知识
+Knowledge: 
+  - name: Topbook
+    url: https://topbook.cc/overview
+    # img: ./images/logos/topbook.jpg
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/topbook.jpg
+    description: 高效生活视频书
+  # - name: 回形针手册
+  #   url: https://www.ipaperclip.net/#/
+  #   # img: ./images/logos/huixingzhen.png
+  #   img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/8RHUPf5g^5qY.png
+  #   description: 高效生活视频书
+  - name: FE-Interview
+    url: http://interview.poetries.top/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/FE-Interview.png
+    description: 前端面试指南
+  - name: 网易公开课
+    url: https://open.163.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/网易公开课.png
+    description: 
+  - name: 网易蜗牛读书
+    url: https://du.163.com/
+    # img: ./images/logos/网易蜗牛
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/网易蜗牛.png
+    description: 时间出新知
+  # - name: 基本操作
+  #   url: https://jibencaozuo.com/
+  #   img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/tp8jhz9LYQI0.png
+  #   description: 交互视频
+  - name: Bilibili
+    url: https://www.bilibili.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/bilibili.png
+    description: 中国年轻人高度聚集的综合性视频社区
+  - name: flex布局可视化 - 大前端面试题库
+    url: http://bigerfe.com/yflex
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/flex.jpg
+    description: 可视化的方式看flex布局的样式
+
+# News: 
+#   - name: 基本操作
+#     url: https://jibencaozuo.com/
+#     img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/tp8jhz9LYQI0.png
+#     description: 交互视频
+#   - name: Bilibili
+#     url: https://www.bilibili.com/
+#     img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/SrT2u1EOc2Z!.png
+#     description: 中国年轻人高度聚集的综合性视频社区
+#   - name: flex布局可视化 - 大前端面试题库
+#     url: http://bigerfe.com/yflex
+#     img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/lju3sE7OKB3Q.jpg
+#     description: 可视化的方式看flex布局的样式
+
+# 娱乐
+# Play:
+Interesting:
+  - name: 小鸡词典
+    url: https://jikipedia.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/what.png
+    description: 便捷查询网络流行词
+  - name: 舔狗之家
+    url: https://fuck.dog/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/wedog.gif
+    description: 
+  - name: CSS-BASED
+    url: https://www.webhek.com/misc-res/species-in-pieces/#
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/CSS-BASED.png
+    description: 30个CSS碎片拼图，30种濒临灭绝动物。 一场物种危机
+  - name: 代码猫-Coding Cat
+    url: https://hostrider.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/代码猫.png
+    description: 
+  - name: 知妖
+    url: https://www.cbaigui.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/知妖.png
+    description: 中外古今妖怪集
+  - name: Emojipedia
+    url: https://emojipedia.org/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/Emoji.png
+    description: Emoji 百科全书
+
+# 游戏
+Game:
+  - name: 红色警戒2
+    url: https://game.chronodivide.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/红色警戒2.jpg
+    description: 高度还原了经典即时战略游戏——红色警戒2
+  - name: 小霸王红白机
+    url: https://www.yikm.net/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/小霸王红白机.png
+    description: 愿我们找回童年的快乐
+    
+# 社区
+Community: 
+  - name: 启嘉网
+    url: http://www.change.tm/index/index
+    # img: ./images/logos/change.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/change.png
+    description: 最年轻的 IT 学习社区
+  - name: 思否
+    url: https://segmentfault.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/思否.png
+    description: 一个开放的技术社区
+  - name: 开源中国
+    url: https://www.oschina.net/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/OSCHINA.png
+    description: 开源中国社区 - OSCHINA - 中文开源技术交流社区
+
+# 平台
+Ambitions:
+  - name: TED
+    url: https://www.ted.com/
+    # img: ./images/logos/TED.png
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/TED.png
+    description: 致力于传播思想的非盈利组织
+  - name: 可汗学院
+    url: https://www.ted.com/
+    # img: ./images/logos/KHAN
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/KHAN.png
+    description: 为任何地方的任何人提供免费的世界级教育
+  - name: MDN 
+    url: https://developer.mozilla.org/zh-CN/docs/Learn
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/MDN.png
+    description: 为 Web 开发的纯粹初学者提供一切开始编写简单网站所需的知识
+
+# 规范
+Specification:
+  - name: NEC(CSS规范)
+    url: http://nec.netease.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/nec.png
+    description: 让你的代码更具智慧和美丽的方法
+  - name: W3C
+    url: https://www.w3.org/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/w3c.jpg
+    description: 万维网联盟（W3C）是一个制定开放标准以确保网络长期增长的国际社会
+  - name: Graphql 规范
+    url: https://spec.graphql.cn/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/graphql.png
+    description: 
+
+
+# 设计
+# 设计师
+Design:
+  - name: Dribbble
+    url: https://dribbble.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/dribbble.png
+    description: 平面、交互、创意类顶尖社区
+  - name: Inspiration Grid
+    url: https://theinspirationgrid.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/灵感网格.png
+    description: 一本旨在歌颂来自世界各地的创意人才的在线杂志
+  - name: Awwwards
+    url: https://www.awwwards.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/awwwards.png
+    description: 为全世界最好的网页打分
+  - name: Minimalissimo
+    url: https://minimalissimo.com/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/minimalissimo.png
+    description: 极简设计杂志网站
+
+
+# 素材图标
+Material: 
+  - name: Iconfont
+    url: https://www.iconfont.cn/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/iconfont.png
+    description: 
+  - name: Font Awesome 中文网
+    url: http://www.fontawesome.com.cn/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/Font Awesome.png
+    description: 
+  - name: unDraw
+    url: https://undraw.co/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/unDraw.png
+    description: 开源插图网站
+  # - name: Icons8
+  #   url: https://undraw.co/
+  #   img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/@Drh0t9lNUC7.png
+  #   description: 素材网站
+  - name: manypixels
+    url: https://www.manypixels.co/gallery
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/manypixels.png
+    description: 可以自定义颜色的免费矢量素材插画库
+
+
+
+# 配色
+Blendent:
+  - name: Color Hunt
+    url: https://colorhunt.co/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/colorhunt.png
+    description: 
+  - name: Uigradients
+    url: https://uigradients.com/#LoveandLiberty
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/uigradients.png
+    description: 渐变 
+  - name: LOL COLORS
+    url: https://www.webdesignrankings.com/resources/lolcolors/
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/webdesignrankings.png
+    description: 
+
+
+
+# ------------------------------------------
+
+# 关于区域
+
+# ------------------------------------------
+
+
+about:
+  url: /about/
+  icon: far fa-heart
+  name: 关于本站
+
+aboutPage:
+  website:
+    head: 关于本站
+    html: '<blockquote><p>本站是 Hexo 主题<a href="https://github.com/HCLonely/hexo-theme-webstack"> webstack </a>为基础的导航站</p></blockquote>'
+  webmaster:
+    head: 关于站长
+    name: 时页博客
+    url: https://www.logmanual.top
+    img: http://39.105.55.81:9000/sport-sedan-map/codegrid-nav/logo/QS@AmRncKSHF.png
+    description: 
+    html: '<br /><blockquote><p>本站是<a href="https://github.com/HCLonely">HCLonely</a>基于<a href="https://github.com/WebStackPage/WebStackPage.github.io">WebStackPage</a>项目做的一款<a href="https://hexo.io/">Hexo</a>主题。</p></blockquote>'
+
+since: 2020
+
+busuanzi:
+  enable: true
+  position: footer # 'footer','sidebar'
+  pv: 本站总访问量$pv
+  uv: 本站总访客数$uv
+
+custom:
+  head: |- # 以下内容插入到<head></head>标签内，可设置多行，注意每行开头至少四个空格
+    <!-- 直接添加html内容即可 -->
+    <!-- 可设置多行 -->
+  body: |- # 以下内容插入到</body>标签之前，可设置多行，注意每行开头至少四个空格
+    <!-- 直接添加html内容即可 -->
+    <!-- 可设置多行 -->
+
+js:
+  header: /js/header.js
+  footer: /js/footer.js
+  jquery: /js/jquery-1.11.1.min.js
+  bootstrap: /js/bootstrap.min.js
+  TweenMax: /js/TweenMax.min.js
+  resizeable: /js/resizeable.min.js
+  joinable: /js/joinable.js
+  xenonApi: /js/xenon-api.min.js
+  xenonToggles: /js/xenon-toggles.min.js
+  xenonCustom: /js/xenon-custom.min.js
+  lozad: /js/lozad.min.js
+  html5shiv: /js/html5shiv.min.js
+  respond: /js/respond.min.js
+  busuanzi: https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js
+
+css:
+  hclonely: /css/hclonely.css
+  fonts: //fonts.loli.net/css?family=Arimo:400,700,400italic
+  linecons: /css/fonts/linecons/css/linecons.min.css
+  fontawesome: /css/fonts/fontawesome/css/all.min.css
+  bootstrap: /css/bootstrap.min.css
+  xenonCore: /css/xenon-core.min.css
+  xenonComponents: /css/xenon-components.min.css
+  xenonSkins: /css/xenon-skins.min.css
+  nav: /css/nav.min.css
